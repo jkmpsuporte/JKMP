@@ -1,0 +1,1 @@
+ALTER TABLE public.ebooks ADD COLUMN IF NOT EXISTS kiwify_url text, ADD COLUMN IF NOT EXISTS cakto_url text;
